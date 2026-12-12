@@ -1,6 +1,6 @@
-# KLX Learning Hub
+# wincore Learning Hub
 
-A training management & intelligence hub for the KLX hackathon.
+A training management & intelligence hub for the wincore hackathon.
 **Not** a content-delivery platform: ingests IFCAM, LinkedIn Learning, Pluralsight, HR data + 12 complementary CSVs, automates the IFCAM directory and change report, and produces deterministic compliance/KPI numbers that the role-aware AI can only *explain*.
 
 ## Golden rule
@@ -36,7 +36,7 @@ The login page is a role picker — the JWT it issues binds email + role + perso
 ## Where things live
 ```
 backend/                       Spring Boot 3.3 + Java 21 + Flyway + JJWT + POI + Commons CSV
-  src/main/java/com/klx/hub/
+  src/main/java/com/wincore/hub/
     config/   ReferenceDateProvider (only place that resolves "today")
     parameter/ ParameterService (audited edits)
     event/    DomainEventPublisher, NotificationListener, AuditController
