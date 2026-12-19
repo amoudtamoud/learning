@@ -7,7 +7,7 @@ COPY . .
 RUN npm run build -- --configuration production
 
 # ---------- runtime stage ----------
-FROM nginx:1.27-alpine
+FROM nginx:1.31-alpine
 RUN addgroup -S klx 2>/dev/null || true
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /src/dist/klx-hub-frontend/browser/ /usr/share/nginx/html/
